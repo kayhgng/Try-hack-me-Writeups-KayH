@@ -1,6 +1,6 @@
 # GLITCH — TryHackMe CTF write-up
 
-**Author:** Hack Er  
+**Author:** Alikay_h
 **Challenge:** GLITCH  
 **Target:** TryHackMe lab machine  
 **Category:** Web exploitation and privilege escalation
